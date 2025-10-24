@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/Jyothi/OneDrive%20-%20MuseComm%20Pvt.%20Ltd/xampp/htdocs/ai_training/nextjs/smartrecco-frontend/app/page.tsx"],"sourcesContent":["import HeaderText from \"@/components/HeaderText\"\nimport InputForm from \"@/components/InputForm\"\nimport Navbar from \"@/components/Navbar\";\n\nexport default function Home() {\n  return (\n    <section className=\"min-h-screen bg-gradient flex\">\n      <section className=\"flex flex-col items-center max-w-[1200px] mx-auto flex-1\">\n        <Navbar/>\n        <HeaderText/>\n        <InputForm/>\n      </section>\n    </section>\n  );\n}"],"names":[],"mappings":";;;;;;;;;;;;;;;;;;;;;;;;AAIe,SAAS;IACtB,qBACE,8VAAC;QAAQ,WAAU;kBACjB,cAAA,8VAAC;YAAQ,WAAU;;8BACjB,8VAAC;;;;;8BACD,8VAAC;;;;;8BACD,8VAAC;;;;;;;;;;;;;;;;AAIT","debugId":null}}]
+}
